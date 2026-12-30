@@ -69,3 +69,12 @@ updates_limit: 8 # number of news items shown on the home page
 <h2 class="home-section-title"><a href="{{ '/publications/' | relative_url }}">Selected Publications</a></h2>
 
 {% include selected_papers.liquid %}
+
+<p class="home-visitors">
+  <a href="https://info.flagcounter.com/DCTo">
+    <img
+      src="https://s05.flagcounter.com/count2/DCTo/bg_FFFFFF/txt_000000/border_CCCCCC/columns_2/maxflags_20/viewers_0/labels_0/pageviews_0/flags_0/percent_0/"
+      alt="Flag Counter"
+    >
+  </a>
+</p>
