@@ -11,14 +11,15 @@ Source of <https://a3276766919shushu.github.io/HEC/>, built with the [al-folio](
 
 ## Update
 
-| To change            | Edit                                                 |
-| -------------------- | ---------------------------------------------------- |
-| Bio, address, photo  | `_pages/about.md` (photo file goes in `assets/img/`) |
-| Publications         | `_bibliography/papers.bib`                           |
-| News                 | add a file to `_news/` named `YYYY-MM-DD-title.md`   |
-| Code repositories    | `_data/repositories.yml`                             |
-| Email, social icons  | `_data/socials.yml`                                  |
-| Name, URL, site text | `_config.yml`                                        |
+| To change            | Edit                                                                             |
+| -------------------- | -------------------------------------------------------------------------------- |
+| Bio, address, photo  | `_pages/about.md` (photo file goes in `assets/img/`, name it in `profile_image`) |
+| Publications         | `_bibliography/papers.bib`                                                       |
+| News                 | add a file to `_news/` named `YYYY-MM-DD-title.md`                               |
+| Code repositories    | `_data/repositories.yml`                                                         |
+| Email, social icons  | `_data/socials.yml`                                                              |
+| Name, URL, site text | `_config.yml`                                                                    |
+| Colors, home layout  | `assets/css/main.scss` (bottom section)                                          |
 
 Useful BibTeX fields in `papers.bib`: `arxiv` (identifier only), `doi`, `code` (repository URL), `pdf` (file in `assets/pdf/` or a URL), `slides`, `poster`, `selected = {true}` (shows the paper on the home page).
 

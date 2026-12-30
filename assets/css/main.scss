@@ -1,0 +1,213 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Site-specific styles: navy header and footer bands, blue links, home layout
+ ******************************************************************************/
+
+$band-color: #1f3a5f;
+$band-text-color: #ffffff;
+$band-hover-color: #9cc9f5;
+$link-color: #1a5fb4;
+
+:root {
+  --global-theme-color: #{$link-color};
+  --global-hover-color: #{$link-color};
+  --global-footer-bg-color: #{$band-color};
+  --global-footer-text-color: #{$band-text-color};
+  --global-footer-link-color: #{$band-text-color};
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.navbar {
+  background-color: $band-color;
+  border-bottom: none;
+  opacity: 1;
+}
+
+.navbar.navbar-light {
+  .navbar-brand,
+  .navbar-nav .nav-item .nav-link {
+    color: $band-text-color;
+
+    &:hover {
+      color: $band-hover-color;
+    }
+  }
+
+  .navbar-nav .nav-item.active > .nav-link {
+    color: $band-text-color;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+
+    &:hover {
+      color: $band-hover-color;
+    }
+  }
+}
+
+.navbar.navbar-light .navbar-brand span {
+  color: inherit;
+}
+
+.navbar-toggler .icon-bar {
+  background-color: $band-text-color;
+}
+
+footer.fixed-bottom a:hover {
+  color: $band-hover-color;
+}
+
+.home-banner {
+  margin: -3rem calc(50% - 50vw) 2.5rem;
+  padding: 2.25rem 1rem;
+  background-color: $band-color;
+  color: $band-text-color;
+  text-align: center;
+
+  .home-banner-title {
+    margin: 0;
+    color: $band-text-color;
+    font-size: 1.6rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .home-banner-subtitle {
+    margin: 0.4rem 0 0;
+    color: $band-text-color;
+    font-size: 1rem;
+    opacity: 0.9;
+  }
+}
+
+.home-profile {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  margin-bottom: 2.5rem;
+
+  .home-photo {
+    flex: 0 0 240px;
+
+    img {
+      width: 100%;
+      border-radius: 4px;
+    }
+  }
+
+  .home-name {
+    margin: 0 0 0.25rem;
+    font-size: 2rem;
+    font-weight: 700;
+  }
+
+  .home-role {
+    margin: 0;
+    font-size: 1.15rem;
+    font-weight: 700;
+  }
+
+  .home-affiliation {
+    margin: 0;
+    font-size: 1.05rem;
+  }
+
+  .home-contact {
+    margin: 1rem 0 0;
+  }
+
+  .home-links {
+    margin: 1rem 0 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+
+    a + a {
+      margin-left: 1.5rem;
+    }
+  }
+}
+
+.home-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2.5rem;
+  margin-bottom: 2rem;
+
+  h2 {
+    margin: 0 0 0.75rem;
+    font-size: 1.35rem;
+    font-weight: 700;
+  }
+
+  ul {
+    margin: 0;
+    padding-left: 1.2rem;
+  }
+
+  li {
+    margin-bottom: 0.75rem;
+  }
+}
+
+.home-section-title {
+  margin: 0 0 0.75rem;
+  font-size: 1.35rem;
+  font-weight: 700;
+
+  a {
+    color: inherit;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .home-profile {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+  }
+
+  .home-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .home-banner .home-banner-title {
+    font-size: 1.15rem;
+  }
+}
