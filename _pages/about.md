@@ -49,6 +49,7 @@ updates_limit: 8 # number of news items shown on the home page
         estimation theory.
       </li>
       <li>I serve as a Technical Program Committee member for IEEE ICC 2027 and IEEE WCNC 2027.</li>
+      <li>I serve as a reviewer for IEEE JSAC, TWC, TCOM, TMC, TVT, TAES, IoT-J, WCL, OJ-COMS and Access, and for IEEE GLOBECOM, WCNC and ICC, among others.</li>
       <li>
         Papers are listed on the <a href="{{ '/publications/' | relative_url }}">publications</a> page, and the code that accompanies them is on the
         <a href="{{ '/repositories/' | relative_url }}">code</a> page.
