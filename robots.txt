@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://a3276766919shushu.github.io/HEC/sitemap.xml
