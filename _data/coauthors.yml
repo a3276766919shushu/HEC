@@ -1,0 +1,6 @@
+# Optional: link co-author names on the publications page to their homepages.
+# Key is the lower-case last name. Example:
+#
+# "alouini":
+#   - firstname: ["Mohamed-Slim", "M.-S."]
+#     url: https://cemse.kaust.edu.sa/profiles/mohamed-slim-alouini

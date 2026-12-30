@@ -1,0 +1,18 @@
+"TWC":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=7693
+  color: "#00629b"
+
+"WCL":
+  url: https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=5962382
+  color: "#00629b"
+
+"AIC":
+  color: "#6b7280"
+
+"arXiv":
+  url: https://arxiv.org/
+  color: "#b31b1b"
+
+"aiXiv":
+  url: https://aixiv.science/
+  color: "#6b7280"

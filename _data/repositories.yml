@@ -1,0 +1,8 @@
+github_users:
+  - a3276766919shushu
+
+repo_description_lines_max: 2
+
+# Add one line per paper repository, in the form <user>/<repo>, for example:
+# github_repos:
+#   - a3276766919shushu/twc-sparse-leo-beam-focusing
