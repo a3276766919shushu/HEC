@@ -2,7 +2,7 @@
 layout: default
 title: about
 permalink: /
-profile_image: # add your photo to assets/img/ and put its file name here, e.g. prof_pic.jpg
+profile_image: prof_pic.jpg # photo file in assets/img/
 updates_limit: 8 # number of news items shown on the home page
 ---
 
