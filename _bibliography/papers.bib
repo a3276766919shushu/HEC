@@ -29,6 +29,8 @@
   publisher   = {IEEE},
   doi         = {10.1109/JIOT.2026.3766824},
   arxiv       = {2610.40723},
+  video       = {/HEC/videos/uav-radio-maps/},
+  abstract    = {We study how prior width and waypoint selection affect adaptive radio environment mapping with an unmanned aerial vehicle (UAV). We use integrated nested Laplace approximation (INLA) to update the posterior of a Matérn Gaussian Markov random field from non-Gaussian Internet of Things observations. Our MaxEnt-SN rule screens reachable cells by Skew-Normal entropy and applies Sherman–Morrison lookahead. The entropy gap relative to a variance-matched Gaussian is sixth order in the shape parameter, helping explain why skewness rarely changes waypoint selection. Across 19 retained ray-traced windows, median residual normalized mean square error (NMSE) penalties relative to MaxEnt-SN are 18.0% for Random and 14.0% for lawnmower sampling. Relative to these baselines, MaxEnt-SN reduces error by 15.3% and 12.3%, respectively. Differences among informative rules remain inconclusive. Increasing the prior shadowing standard deviation from 6.0 to 10.025 dB improves accuracy and coverage. Both improve monotonically over 4–16 dB, but undercoverage persists. Online estimation yields about 6.5 dB without recovering these gains. Across 30 measured LoRaWAN windows with simulated counts, adaptive sampling retains its advantage on received cells. The training-derived width minimizes the tested interval score, and GP-UCB yields nominally 3–5% lower NMSE than MaxEnt-SN. The preferred width depends on the dataset, scoring domain, and model mismatch.},
   selected    = {true}
 }
 
