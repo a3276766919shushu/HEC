@@ -193,13 +193,23 @@ footer.fixed-bottom a:hover {
 
 .research-card {
   display: grid;
-  grid-template-columns: 28% 1fr;
+  grid-template-columns: 36% 1fr;
   gap: 1.6rem;
   align-items: start;
   padding: 1.9rem 0;
 
   & + .research-card {
     border-top: 1px solid #d8e0ea;
+  }
+
+  &.research-card-text {
+    grid-template-columns: 1fr;
+  }
+
+  .research-figure-crop {
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+    object-position: 100% 55%;
   }
 
   .research-figure {

@@ -42,7 +42,11 @@ updates_limit: 4 # number of news items shown on the home page
     </div>
 
     <article class="research-card">
-      <img class="research-figure" src="{{ '/assets/img/research/leo-beam-focusing.svg' | relative_url }}" alt="">
+      <img
+        class="research-figure"
+        src="{{ '/assets/img/publication_preview/twc2026-leo-beam-focusing.webp' | relative_url }}"
+        alt="System model: a sparse LEO satellite formation focusing a beam on an airborne user"
+      >
       <div>
         <span class="home-label">IEEE Transactions on Wireless Communications · 2026</span>
         <h3><a href="https://doi.org/10.1109/TWC.2026.3760180">Beam focusing with sparse LEO satellite formations</a></h3>
@@ -59,7 +63,11 @@ updates_limit: 4 # number of news items shown on the home page
     </article>
 
     <article class="research-card">
-      <img class="research-figure" src="{{ '/assets/img/research/uav-radio-maps.svg' | relative_url }}" alt="">
+      <img
+        class="research-figure research-figure-crop"
+        src="{{ '/assets/video/iotj2026-uav-radio-maps-poster.webp' | relative_url }}"
+        alt="A UAV sampling a radio environment map"
+      >
       <div>
         <span class="home-label">IEEE Internet of Things Journal · 2026</span>
         <h3><a href="https://doi.org/10.1109/JIOT.2026.3766824">Mapping wireless coverage with a UAV</a></h3>
@@ -72,8 +80,7 @@ updates_limit: 4 # number of news items shown on the home page
       </div>
     </article>
 
-    <article class="research-card">
-      <img class="research-figure" src="{{ '/assets/img/research/pinching-antenna-localization.svg' | relative_url }}" alt="">
+    <article class="research-card research-card-text">
       <div>
         <span class="home-label">Preprint · 2026</span>
         <h3><a href="https://arxiv.org/abs/2611.40060">Localization with pinching antennas</a></h3>
