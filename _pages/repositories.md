@@ -7,7 +7,7 @@ nav: true
 nav_order: 3
 ---
 
-Code for all accepted papers is available upon request by email.
+Code for all accepted papers is available upon request by email: [changhao.he@kaust.edu.sa](mailto:changhao.he@kaust.edu.sa) or [hch@bupt.cn](mailto:hch@bupt.cn).
 
 {% if site.data.repositories.github_users %}
 
