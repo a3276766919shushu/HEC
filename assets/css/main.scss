@@ -117,10 +117,18 @@ footer.fixed-bottom a:hover {
   }
 
   .home-bio {
-    max-width: 63ch;
+    max-width: 68ch;
     margin: 0;
-    font-size: 1.05rem;
-    line-height: 1.65;
+    font-size: 1rem;
+    line-height: 1.6;
+  }
+
+  ul.home-bio {
+    padding-left: 1.2rem;
+
+    li {
+      margin-bottom: 0.45rem;
+    }
   }
 
   .home-links {
@@ -178,6 +186,10 @@ footer.fixed-bottom a:hover {
   }
 }
 
+.home-publications {
+  margin-top: 1.5rem;
+}
+
 .home-section-head {
   display: flex;
   align-items: baseline;
@@ -191,62 +203,6 @@ footer.fixed-bottom a:hover {
   }
 }
 
-.research-card {
-  display: grid;
-  grid-template-columns: 36% 1fr;
-  gap: 1.6rem;
-  align-items: start;
-  padding: 1.9rem 0;
-
-  & + .research-card {
-    border-top: 1px solid #d8e0ea;
-  }
-
-  &.research-card-text {
-    grid-template-columns: 1fr;
-  }
-
-  .research-figure-crop {
-    aspect-ratio: 16 / 9;
-    object-fit: cover;
-    object-position: 100% 55%;
-  }
-
-  .research-figure {
-    display: block;
-    width: 100%;
-    height: auto;
-    margin-top: 0.25rem;
-    border-radius: 5px;
-    background: #edf2f8;
-  }
-
-  h3 {
-    margin: 0.35rem 0 0.5rem;
-    font-size: 1.4rem;
-    font-weight: 500;
-    line-height: 1.25;
-
-    a {
-      color: $band-color;
-    }
-  }
-
-  p {
-    margin: 0;
-    line-height: 1.56;
-  }
-
-  .research-links {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 1.1rem;
-    margin-top: 0.6rem;
-    font-size: 0.92rem;
-    font-weight: 500;
-  }
-}
-
 .home-label {
   display: block;
   color: $link-color;
@@ -255,21 +211,6 @@ footer.fixed-bottom a:hover {
   letter-spacing: 0.055em;
   line-height: 1.55;
   text-transform: uppercase;
-}
-
-.research-more {
-  margin: 0;
-  padding-top: 1.5rem;
-  border-top: 1px solid #d8e0ea;
-
-  ul {
-    margin: 0.4rem 0 0;
-    padding-left: 1.2rem;
-  }
-
-  li {
-    margin-bottom: 0.4rem;
-  }
 }
 
 .news-item {
@@ -291,26 +232,6 @@ footer.fixed-bottom a:hover {
   p {
     margin: 0;
     line-height: 1.56;
-  }
-}
-
-.home-service {
-  margin-top: 1.6rem;
-  padding-top: 1.6rem;
-  border-top: 1px solid #d8e0ea;
-
-  h2 {
-    margin-bottom: 0.85rem;
-    font-size: 1.45rem;
-  }
-
-  p {
-    margin: 0;
-    line-height: 1.56;
-  }
-
-  p + p {
-    margin-top: 0.6rem;
   }
 }
 
@@ -349,23 +270,5 @@ footer.fixed-bottom a:hover {
 @media (max-width: 575.98px) {
   .home-intro .home-bio {
     clear: both;
-  }
-
-  .research-card {
-    grid-template-columns: 1fr;
-    gap: 0.9rem;
-
-    .research-figure {
-      max-width: 360px;
-    }
-  }
-}
-
-.home-visitors {
-  margin: 1.5rem 0 2rem;
-
-  img {
-    max-width: 100%;
-    height: auto;
   }
 }
